@@ -49,7 +49,6 @@
   .hero p.sub{font-size:1.08rem;max-width:46ch;margin-top:18px;color:rgba(243,238,227,0.82);}
   .hero .cta-row{display:flex;gap:14px;margin-top:28px;flex-wrap:wrap;}
   .btn-primary{background:var(--amber);color:var(--navy-deep);border:none;padding:15px 28px;font-weight:700;font-size:0.9rem;text-transform:uppercase;letter-spacing:0.03em;border-radius:2px;}
-  .btn-ghost{background:transparent;color:var(--parchment);border:1px solid rgba(243,238,227,0.35);padding:15px 28px;font-weight:600;font-size:0.9rem;border-radius:2px;text-decoration:none;}
   .stamp-wrap{display:flex;justify-content:center;}
   .stamp{width:180px;height:180px;border-radius:50%;border:3px solid var(--amber);display:flex;align-items:center;justify-content:center;transform:rotate(-14deg);color:var(--amber);text-align:center;font-family:var(--mono);text-transform:uppercase;letter-spacing:0.07em;font-size:0.72rem;position:relative;opacity:0.92;}
   .stamp::before{content:"";position:absolute;inset:9px;border:1px solid var(--amber);border-radius:50%;opacity:0.6;}
@@ -85,10 +84,8 @@
   .cover-c{background:linear-gradient(160deg,var(--azure) 0%,var(--navy) 100%);border-left:6px solid var(--parchment);}
   .cover-case{font-family:var(--mono);font-size:0.62rem;letter-spacing:0.08em;text-transform:uppercase;}
   .cover-a .cover-case, .cover-c .cover-case{color:rgba(243,238,227,0.7);}
-  .cover-b .cover-case{color:var(--azure);}
   .cover-title{font-family:var(--serif-display);font-size:1.25rem;letter-spacing:0.02em;line-height:1;}
   .cover-a .cover-title, .cover-c .cover-title{color:var(--parchment);}
-  .cover-b .cover-title{color:var(--navy);}
   .cover-ribbon{position:absolute;top:10px;right:-30px;background:var(--amber);color:var(--navy-deep);font-family:var(--mono);font-size:0.6rem;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;padding:3px 34px;transform:rotate(38deg);}
   .book-meta{margin-top:12px;}
   .book-tag{font-family:var(--mono);font-size:0.68rem;letter-spacing:0.05em;text-transform:uppercase;color:var(--azure);}
@@ -103,8 +100,6 @@
   .book-price.pending{color:#8a8f98;font-size:0.72rem;}
   .btn-buy{background:var(--navy);color:var(--parchment);border:none;padding:9px 14px;font-size:0.74rem;font-weight:700;text-transform:uppercase;letter-spacing:0.03em;border-radius:2px;}
   section.dark .btn-buy{background:var(--amber);color:var(--navy-deep);}
-  .btn-buy.ghost{background:transparent;border:1px solid var(--paper-line);color:var(--navy);}
-  section.dark .btn-buy.ghost{border-color:rgba(243,238,227,0.3);color:var(--parchment);}
   .slot-card .cover{border:1px dashed rgba(11,29,51,0.3);background:rgba(11,29,51,0.03);align-items:center;text-align:center;justify-content:center;}
   section.dark .slot-card .cover{border-color:rgba(243,238,227,0.3);background:rgba(243,238,227,0.04);}
   .slot-card .cover-title{font-size:0.85rem;color:#6a6f78;text-transform:none;letter-spacing:0;}
@@ -136,7 +131,6 @@
     <nav class="links">
       <a href="#ebooks">Ebooks</a>
       <a href="#devocionais">Devocionais</a>
-      <a href="#livros">Livros</a>
       <a href="#faq">Perguntas</a>
     </nav>
     <button class="nav-cta" onclick="document.getElementById('ebooks').scrollIntoView()">Ver loja</button>
@@ -148,7 +142,7 @@
     <div>
       <p class="eyebrow">Caso aberto desde o primeiro século</p>
       <h1>Sua fé nunca foi cega<br>só faltava você ver o que <em>já estava escrito.</em></h1>
-      <p class="sub"> Reuni aqui meus ebooks e de alguns autores, uma seleção de devocionais que valem seu tempo e o material que ainda estou construindo — tudo com o mesmo critério dos vídeos: fonte antes de opinião.</p>
+      <p class="sub">Reuni aqui meus ebooks e de alguns autores, uma seleção de devocionais que valem seu tempo e o material que ainda estou construindo — tudo com o mesmo critério dos vídeos: fonte antes de opinião.</p>
       <div class="cta-row">
         <button class="btn-primary" onclick="document.getElementById('ebooks').scrollIntoView()">Ver a loja</button>
       </div>
@@ -202,7 +196,7 @@
       </div>
 
       <div class="book-card">
-        <a href="https://pay.kiwify.com.br/Ok7NkK7" target="_blank" rel="noopener" style="text-decoration:none;display:block;">
+        <a href="produto-manual-homem.html" style="text-decoration:none;display:block;">
           <div class="cover" style="padding:0;">
             <img src="capa-manual.jpg" alt="Capa do ebook Manual do Homem Espiritual Inabalável" style="width:100%;height:100%;object-fit:cover;">
           </div>
@@ -212,15 +206,14 @@
           <div class="book-format">Ebook · PDF</div>
           <div class="book-price-row">
             <span class="book-price">Disponível</span>
-            <a href="https://pay.kiwify.com.br/Ok7NkK7" target="_blank" rel="noopener" class="btn-buy" style="text-decoration:none;">Comprar</a>
+            <a href="produto-manual-homem.html" class="btn-buy" style="text-decoration:none;">Ver mais</a>
           </div>
         </div>
       </div>
 
       <div class="book-card">
-        <a href="https://kiwify.app/xegTIfC?afid=qe0EdUOf" target="_blank" rel="noopener" style="text-decoration:none;display:block;">
+        <a href="produto-panorama-biblico.html" style="text-decoration:none;display:block;">
           <div class="cover" style="padding:0;">
-            <div class="cover-ribbon"></div>
             <img src="capa-manual-panoramico.png" alt="Capa do ebook Manual Prático da Bíblia - Panorama Bíblico" style="width:100%;height:100%;object-fit:cover;">
           </div>
         </a>
@@ -229,31 +222,24 @@
           <div class="book-format">Ebook · PDF</div>
           <div class="book-price-row">
             <span class="book-price">Disponível</span>
-            <a href="https://kiwify.app/xegTIfC?afid=qe0EdUOf" target="_blank" rel="noopener" class="btn-buy" style="text-decoration:none;">Comprar</a>
+            <a href="produto-panorama-biblico.html" class="btn-buy" style="text-decoration:none;">Ver mais</a>
           </div>
         </div>
       </div>
 
       <div class="book-card">
-  <a href="https://pay.kiwify.com.br/Sk36HeM" target="_blank" rel="noopener" style="text-decoration:none;display:block;">
-    <div class="cover" style="padding:0;">
-      <div class="cover-ribbon"></div>
-      <img src="capa-detetive-deserto.png" alt="Capa do ebook O Detetive e o Deserto" style="width:100%;height:100%;object-fit:cover;">
-    </div>
-  </a>
-  <div class="book-meta">
-    <div class="book-name">O Detetive e o Deserto</div>
-    <div class="book-format">Ebook · PDF</div>
-    <div class="book-price-row">
-      <span class="book-price">Disponível</span>
-      <a href="https://pay.kiwify.com.br/Sk36HeM" target="_blank" rel="noopener" class="btn-buy" style="text-decoration:none;">Comprar</a>
-    </div>
-  </div>
-      </div>
-        </div>
+        <a href="produto-detetive-deserto.html" style="text-decoration:none;display:block;">
+          <div class="cover" style="padding:0;">
+            <img src="capa-detetive-deserto.png" alt="Capa do ebook O Detetive e o Deserto" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+        </a>
         <div class="book-meta">
-          <div class="book-name">Próximo ebook</div>
-          <div class="book-format">Data a definir</div>
+          <div class="book-name">O Detetive e o Deserto</div>
+          <div class="book-format">Ebook · PDF</div>
+          <div class="book-price-row">
+            <span class="book-price">Disponível</span>
+            <a href="produto-detetive-deserto.html" class="btn-buy" style="text-decoration:none;">Ver mais</a>
+          </div>
         </div>
       </div>
 
@@ -278,108 +264,50 @@
     <div class="shelf" id="shelf-devocionais">
 
       <div class="book-card">
-  <a href="https://kiwify.app/Z5Lxm4U?afid=5k276nC4" target="_blank" rel="noopener" style="text-decoration:none;display:block;">
-    <div class="cover" style="padding:0;">
-      <div class="cover-ribbon"></div>
-      <img src="capa-rumo-santidade.png" alt="Capa do ebook Desafio Rumo à Santidade" style="width:100%;height:100%;object-fit:cover;">
-    </div>
-  </a>
-  <div class="book-meta">
-    <div class="book-name">Desafio Rumo à Santidade</div>
-    <div class="book-format">Ebook · PDF</div>
-    <div class="book-price-row">
-      <span class="book-price">Disponível</span>
-      <a href="https://kiwify.app/Z5Lxm4U?afid=5k276nC4" target="_blank" rel="noopener" class="btn-buy" style="text-decoration:none;">Comprar</a>
-    </div>
-  </div>
+        <a href="produto-rumo-santidade.html" style="text-decoration:none;display:block;">
+          <div class="cover" style="padding:0;">
+            <img src="capa-rumo-santidade.png" alt="Capa do ebook Desafio Rumo à Santidade" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+        </a>
+        <div class="book-meta">
+          <div class="book-name">Desafio Rumo à Santidade</div>
+          <div class="book-format">Ebook · PDF</div>
+          <div class="book-price-row">
+            <span class="book-price">Disponível</span>
+            <a href="produto-rumo-santidade.html" class="btn-buy" style="text-decoration:none;">Ver mais</a>
+          </div>
+        </div>
       </div>
 
       <div class="book-card">
-  <a href="https://hotm.io/Devocionalintimidade" target="_blank" rel="noopener" style="text-decoration:none;display:block;">
-    <div class="cover" style="padding:0;">
-      <div class="cover-ribbon"></div>
-      <img src="capa-devocional-intimidade.jpg" alt="Capa do Devocional Íntimo" style="width:100%;height:100%;object-fit:cover;">
-    </div>
-  </a>
-  <div class="book-meta">
-    <div class="book-name">Devocional Íntimo</div>
-    <div class="book-format">Devocional · PDF</div>
-    <div class="book-price-row">
-      <span class="book-price">Disponível</span>
-      <a href="https://hotm.io/Devocionalintimidade" target="_blank" rel="noopener" class="btn-buy" style="text-decoration:none;">Comprar</a>
-    </div>
-  </div>
-      </div>
+        <a href="https://hotm.io/Devocionalintimidade" target="_blank" rel="noopener" style="text-decoration:none;display:block;">
+          <div class="cover" style="padding:0;">
+            <img src="capa-devocional-intimidade.jpg" alt="Capa do Devocional Íntimo" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+        </a>
+        <div class="book-meta">
+          <div class="book-name">Devocional Íntimo</div>
+          <div class="book-format">Devocional · PDF</div>
+          <div class="book-price-row">
+            <span class="book-price">Disponível</span>
+            <a href="https://hotm.io/Devocionalintimidade" target="_blank" rel="noopener" class="btn-buy" style="text-decoration:none;">Comprar</a>
+          </div>
         </div>
+      </div>
 
       <div class="book-card">
-  <a href="https://hotm.io/Devocionalfilhos" target="_blank" rel="noopener" style="text-decoration:none;display:block;">
-    <div class="cover" style="padding:0;">
-      <div class="cover-ribbon"></div>
-      <img src="capa-devocional-filhos.jpg" alt="Capa do Devocional com os Filhos" style="width:100%;height:100%;object-fit:cover;">
-    </div>
-  </a>
-  <div class="book-meta">
-    <div class="book-name">Devocional com os Filhos</div>
-    <div class="book-format">Devocional · PDF</div>
-    <div class="book-price-row">
-      <span class="book-price">Disponível</span>
-      <a href="https://hotm.io/Devocionalfilhos" target="_blank" rel="noopener" class="btn-buy" style="text-decoration:none;">Comprar</a>
-    </div>
-  </div>
-      </div>
-  </div>
-
-      <div class="book-card slot-card">
-        <div class="cover cover-b">
-          <span class="cover-case">Vaga 3</span>
-          <span class="cover-title">Título do devocional</span>
-        </div>
+        <a href="https://hotm.io/Devocionalfilhos" target="_blank" rel="noopener" style="text-decoration:none;display:block;">
+          <div class="cover" style="padding:0;">
+            <img src="capa-devocional-filhos.jpg" alt="Capa do Devocional com os Filhos" style="width:100%;height:100%;object-fit:cover;">
+          </div>
+        </a>
         <div class="book-meta">
-          <span class="book-tag">Selecionado por Felipe</span>
-          <div class="book-name">Adicionar título e autor</div>
-          <div class="book-format">Formato a definir</div>
-        </div>
-      </div>
-
-    </div>
-  </div>
-</section>
-
-<!-- LIVROS SHELF -->
-<section id="livros">
-  <div class="section-head">
-    <div>
-      <h2>Livros</h2>
-      <p>Os próximos passos, em formato mais longo que ebook.</p>
-    </div>
-    <div class="shelf-nav">
-      <button class="shelf-btn" onclick="scrollShelf('shelf-livros',-1)">←</button>
-      <button class="shelf-btn" onclick="scrollShelf('shelf-livros',1)">→</button>
-    </div>
-  </div>
-  <div class="shelf-outer">
-    <div class="shelf" id="shelf-livros">
-
-      <div class="book-card slot-card">
-        <div class="cover cover-a" style="opacity:0.75;">
-          <span class="cover-case">Caso Nº 004</span>
-          <span class="cover-title">Em investigação</span>
-        </div>
-        <div class="book-meta">
-          <div class="book-name">Próximo livro</div>
-          <div class="book-format">Título e data a definir</div>
-        </div>
-      </div>
-
-      <div class="book-card slot-card">
-        <div class="cover cover-a" style="opacity:0.6;">
-          <span class="cover-case">Caso Nº 005</span>
-          <span class="cover-title">Reservado</span>
-        </div>
-        <div class="book-meta">
-          <div class="book-name">Vaga reservada</div>
-          <div class="book-format">A definir</div>
+          <div class="book-name">Devocional com os Filhos</div>
+          <div class="book-format">Devocional · PDF</div>
+          <div class="book-price-row">
+            <span class="book-price">Disponível</span>
+            <a href="https://hotm.io/Devocionalfilhos" target="_blank" rel="noopener" class="btn-buy" style="text-decoration:none;">Comprar</a>
+          </div>
         </div>
       </div>
 
@@ -397,7 +325,7 @@
   <div class="faq">
     <details class="faq-item" open>
       <summary>É tudo escrito por você?</summary>
-      <p>Não. Nem todas as obras aqui são de minha autoria — vários ebooks são de outros autores. Os que eu mesmo escrevi trazem meu nome logo na abertura do material,</p>
+      <p>Não. Nem todas as obras aqui são de minha autoria — vários ebooks são de outros autores. Os que eu mesmo escrevi trazem meu nome logo na abertura do material, então fica claro pra você quem escreveu cada um antes de comprar.</p>
     </details>
     <details class="faq-item">
       <summary>Como funciona a entrega depois que eu comprar?</summary>
