@@ -40,6 +40,23 @@
   .cta-final p{color:rgba(243,238,227,0.78);max-width:50ch;margin:0 auto 22px;}
   footer{padding:24px;text-align:center;font-family:var(--mono);font-size:0.72rem;color:#8a8f98;}
 </style>
+<!-- Meta Pixel: Loja Fala Felipe -->
+<script>
+!function(f,b,e,v,n,t,s)
+{if(f.fbq)return;n=f.fbq=function(){n.callMethod?
+n.callMethod.apply(n,arguments):n.queue.push(arguments)};
+if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';
+n.queue=[];t=b.createElement(e);t.async=!0;
+t.src=v;s=b.getElementsByTagName(e)[0];
+s.parentNode.insertBefore(t,s)}(window, document,'script',
+'https://connect.facebook.net/en_US/fbevents.js');
+fbq('init', '4640110326266777');
+fbq('track', 'PageView');
+fbq('track', 'ViewContent', {content_name: 'O Detetive e o Deserto', content_type: 'product'});
+</script>
+<noscript><img height="1" width="1" style="display:none" alt=""
+src="https://www.facebook.com/tr?id=4640110326266777&ev=PageView&noscript=1"/></noscript>
+<!-- Fim Meta Pixel -->
 </head>
 <body>
 
@@ -56,7 +73,7 @@
       <p class="eyebrow">Ebook · PDF</p>
       <h1>O Detetive e o Deserto</h1>
       <p class="hook">"O deserto aparece cedo demais e volta seguido demais na Bíblia pra ser coincidência. Moisés, Elias, João Batista, o próprio Jesus — todos passaram por lá antes de qualquer coisa importante acontecer."</p>
-      <a href="https://pay.kiwify.com.br/Sk36HeM" target="_blank" rel="noopener" class="btn-buy-big">Quero este ebook</a>
+      <a href="https://pay.kiwify.com.br/Sk36HeM" onclick="fbq(\'track\', \'InitiateCheckout\', {content_name: \'O Detetive e o Deserto'});" target="_blank" rel="noopener" class="btn-buy-big">Quero este ebook</a>
       <div class="price-note">Entrega digital imediata após a confirmação do pagamento</div>
     </div>
   </div>
@@ -86,7 +103,7 @@
   <div class="wrap">
     <h2>Todo caso importante começou no deserto.</h2>
     <p>Descubra por quê — com evidência, não com clichê.</p>
-    <a href="https://pay.kiwify.com.br/Sk36HeM" target="_blank" rel="noopener" class="btn-buy-big">Comprar agora</a>
+    <a href="https://pay.kiwify.com.br/Sk36HeM" onclick="fbq(\'track\', \'InitiateCheckout\', {content_name: \'O Detetive e o Deserto'});" target="_blank" rel="noopener" class="btn-buy-big">Comprar agora</a>
   </div>
 </section>
 
