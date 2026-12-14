@@ -13,7 +13,8 @@
     --serif-display:'Bebas Neue', sans-serif; --sans:'DM Sans', sans-serif; --mono:'DM Mono', monospace;
   }
   *{box-sizing:border-box;}
-  body{margin:0;font-family:var(--sans);background:var(--parchment);color:var(--ink);line-height:1.6;}
+  html{-webkit-text-size-adjust:100%;}
+  body{margin:0;font-family:var(--sans);background:var(--parchment);color:var(--ink);line-height:1.6;overflow-x:clip;}
   h1,h2,.display{font-family:var(--serif-display);letter-spacing:0.02em;line-height:0.98;text-transform:uppercase;margin:0;}
   a{color:inherit;}
   img{display:block;max-width:100%;}
@@ -22,23 +23,25 @@
   header.site{background:var(--navy-deep);padding:16px 24px;}
   header.site a{font-family:var(--mono);font-size:0.8rem;color:rgba(243,238,227,0.75);text-decoration:none;}
   .hero{background:var(--navy);color:var(--parchment);padding:40px 24px 48px;}
-  .hero .wrap{display:grid;grid-template-columns:220px 1fr;gap:32px;align-items:start;}
-  @media (max-width:600px){ .hero .wrap{grid-template-columns:1fr;} .hero .cover-col{max-width:220px;margin:0 auto;} }
+  .hero .wrap{display:grid;grid-template-columns:220px minmax(0,1fr);gap:32px;align-items:start;}
+  @media (max-width:600px){ .hero .wrap{grid-template-columns:minmax(0,1fr);} .hero .cover-col{max-width:220px;margin:0 auto;} }
   .hero .cover-col img{border-radius:4px;box-shadow:0 20px 40px -20px rgba(0,0,0,0.6);}
   .hero h1{font-size:clamp(1.9rem,5vw,2.7rem);margin-top:10px;}
   .hero .hook{font-style:italic;color:rgba(243,238,227,0.85);margin-top:14px;font-size:1.05rem;border-left:2px solid var(--amber);padding-left:14px;}
   .price-block{margin-top:22px;}
   .price-old{font-family:var(--mono);font-size:0.85rem;color:rgba(243,238,227,0.55);text-decoration:line-through;}
-  .price-new{font-family:var(--serif-display);font-size:2.2rem;color:var(--amber);line-height:1;margin-top:2px;}
-  .price-new small{font-size:1rem;color:rgba(243,238,227,0.75);font-family:var(--mono);letter-spacing:0;}
   .price-promo{font-weight:700;color:var(--amber);font-size:1.1rem;margin-top:6px;}
   .price-promo-note{font-family:var(--mono);font-size:0.78rem;color:rgba(243,238,227,0.75);margin-top:6px;}
   .btn-buy-big{display:inline-block;background:var(--amber);color:var(--navy-deep);font-weight:700;text-transform:uppercase;letter-spacing:0.03em;padding:16px 30px;border-radius:2px;text-decoration:none;font-size:0.95rem;margin-top:18px;}
   .price-note{font-family:var(--mono);font-size:0.78rem;color:rgba(243,238,227,0.6);margin-top:10px;}
   section.body{padding:48px 24px;}
-  section.body h2{font-size:1.5rem;color:var(--navy);margin-bottom:14px;}
+  section.body h2{font-size:1.5rem;color:var(--navy);margin:36px 0 14px;}
+  section.body h2:first-child{margin-top:0;}
   section.body p{color:#33363d;margin:0 0 16px;font-size:1rem;}
   section.body p.lead{font-size:1.12rem;color:var(--ink);}
+  .basta{background:var(--navy);border-radius:4px;padding:26px 28px;margin:28px 0;text-align:center;}
+  .basta p{color:var(--parchment);font-size:1.15rem;margin:0;}
+  .basta p b{color:var(--amber);}
   .chapters{background:#fffdf7;border:1px solid var(--paper-line);border-radius:4px;padding:24px 26px;margin:24px 0;}
   .chapters ol{margin:0;padding-left:20px;}
   .chapters li{margin-bottom:12px;color:#2b2e34;}
@@ -51,8 +54,8 @@
   .guardar p{color:rgba(243,238,227,0.85);font-style:italic;margin:0 0 14px;font-size:1.02rem;}
   .guardar p:last-child{margin-bottom:0;}
   .guardar p b{color:var(--amber);font-style:normal;font-family:var(--mono);font-size:0.72rem;letter-spacing:0.1em;text-transform:uppercase;display:block;margin-bottom:2px;}
-  .who{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:24px 0;}
-  @media (max-width:600px){ .who{grid-template-columns:1fr;} }
+  .who{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin:24px 0;}
+  @media (max-width:600px){ .who{grid-template-columns:minmax(0,1fr);} }
   .who-box{background:#fffdf7;border:1px solid var(--paper-line);border-radius:4px;padding:20px 22px;}
   .who-box.no{opacity:0.75;}
   .who-box h3{font-family:var(--mono);font-size:0.78rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--azure);margin:0 0 10px;}
@@ -67,8 +70,11 @@
   .cta-final h2{color:var(--parchment);font-size:1.7rem;margin-bottom:12px;}
   .cta-final p{color:rgba(243,238,227,0.78);max-width:50ch;margin:0 auto 8px;}
   .cta-final .price-old{color:rgba(243,238,227,0.55);}
-  .cta-final .price-new{margin-top:2px;}
-  footer{padding:24px;text-align:center;font-family:var(--mono);font-size:0.72rem;color:#8a8f98;}
+  footer{padding:24px 24px 110px;text-align:center;font-family:var(--mono);font-size:0.72rem;color:#8a8f98;}
+  .barra-fixa{position:fixed;left:0;right:0;bottom:0;background:var(--navy-deep);border-top:2px solid var(--amber);padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:14px;z-index:50;}
+  .barra-fixa .barra-texto{color:var(--parchment);font-size:0.85rem;line-height:1.3;min-width:0;}
+  .barra-fixa .barra-texto b{color:var(--amber);display:block;font-size:0.95rem;}
+  .barra-fixa a{background:var(--amber);color:var(--navy-deep);font-weight:700;text-transform:uppercase;letter-spacing:0.03em;padding:14px 22px;border-radius:2px;text-decoration:none;font-size:0.9rem;white-space:nowrap;}
 </style>
 </head>
 <body>
@@ -85,7 +91,7 @@
     <div>
       <p class="eyebrow">Caso Nº 001 · Ebook · PDF</p>
       <h1>A História Não Mente</h1>
-      <p class="hook">"A fé não é cega. Ela tem fundamento, e fundamento se mostra."</p>
+      <p class="hook">"E se for tudo inventado?" Se essa pergunta já passou pela sua cabeça, este livro foi escrito para você.</p>
       <div class="price-block">
         <div class="price-old">de R$ 47,00</div>
         <div class="price-promo">Em promoção por tempo limitado</div>
@@ -100,10 +106,52 @@
 <section class="body">
   <div class="wrap">
 
-    <h2>A pergunta que ninguém quer fazer sozinho</h2>
+    <h2>A pergunta que você já fez a si mesmo</h2>
     <p class="lead">E se for tudo inventado? E se Jesus for só uma história bonita? E se a Bíblia for um livro que um grupo de pessoas escreveu para controlar os outros?</p>
-    <p>Se você já pensou isso, este livro é para você. E eu preciso te dizer uma coisa logo no começo: essa pergunta não é falta de fé. É o começo de uma investigação.</p>
-    <p>Eu não escrevi este livro para ganhar discussão. Escrevi para mostrar documento. Nome, data, lugar. Fonte antes de opinião. Se a história confirma, eu mostro. Se a fé afirma, eu digo.</p>
+    <p>Talvez você nunca tenha falado isso em voz alta. Mas a pergunta já apareceu. Num vídeo que alguém te mandou. Numa conversa no trabalho. Deitado, antes de dormir, quando a cabeça não desliga.</p>
+    <p>E eu preciso te dizer uma coisa logo no começo: essa pergunta não é falta de fé. É o começo de uma investigação. O problema não é perguntar. O problema é ficar sem resposta.</p>
+
+    <h2>E aí você travou</h2>
+    <p>Alguém pergunta: "Mas como você sabe que Jesus existiu mesmo?" E você trava. Sabe que crê, sente que é verdade, mas na hora de responder sai só um "porque está na Bíblia". A pessoa ri. Você muda de assunto. E volta para casa com aquela sensação ruim de quem perdeu uma conversa que importava.</p>
+    <p>Com o tempo, isso vai pesando. Você começa a evitar o assunto. Para de falar de Cristo perto de certas pessoas, com medo de travar de novo. E a dúvida, que era uma pergunta, vira um silêncio. Um silêncio que vai crescendo entre você e Deus.</p>
+
+    <h2>Eu conheço esse lugar</h2>
+    <p>Eu não escrevi este livro de um lugar distante de você. Eu já estive exatamente aí: crendo de verdade, mas sem saber responder.</p>
+    <p>O pesadelo, para mim, era ver gente que eu amo se afastando de Deus não por rebeldia, mas porque ninguém nunca respondeu a pergunta dela. Gente boa, sincera, que ouviu "é só ter fé" quando o que ela precisava era de uma resposta. Eu decidi que, comigo, não ia ser assim. Fui atrás das fontes. Não de opinião de internet: de documento, de pedra, de manuscrito. Nome, data, lugar.</p>
+    <p>Este livro é o que eu encontrei. E eu escrevi do jeito que eu gostaria de ter recebido na época em que eu travava: simples, direto, sem enrolação e sem gritar com ninguém.</p>
+
+    <h2>Se nada mudar, a dúvida cresce</h2>
+    <p>Dúvida sem resposta não fica parada. Ela cresce. Hoje é uma pergunta que você evita. Amanhã é um filho seu perguntando e você travando de novo, na frente dele. Depois é você percebendo que parou de orar como antes, porque no fundo ficou aquela pulga atrás da orelha: "e se for tudo inventado mesmo?"</p>
+    <p>Não precisa ser assim. A história já respondeu essa pergunta. Só faltava alguém te mostrar onde.</p>
+
+    <div class="basta">
+      <p>Chega de travar. <b>Da próxima vez, você responde.</b></p>
+    </div>
+
+    <h2>A promessa deste livro é simples</h2>
+    <p>Quando alguém te perguntar se Jesus existiu, você vai responder com nome, data e lugar. Quando disserem que os evangelhos foram inventados séculos depois, você vai saber mostrar por que não houve tempo para isso. Quando falarem que fé é acreditar de olhos fechados, você vai poder dizer, com calma: a minha não é cega. Ela tem fundamento, e fundamento se mostra.</p>
+    <p>Não é um livro de frase motivacional. É um dossiê. A história confirma. A fé afirma.</p>
+
+    <h2>A prova fala por si</h2>
+    <div class="evidence">
+      <div class="evidence-item">
+        <span class="mark">—</span>
+        <p>Um historiador romano que perseguia cristãos registrou a crucificação de Jesus sob Pôncio Pilatos. O nome dele é Tácito. Ele não tinha motivo nenhum para ajudar a nossa fé. Confirmou mesmo assim.</p>
+      </div>
+      <div class="evidence-item">
+        <span class="mark">—</span>
+        <p>Uma pedra com o nome de Pilatos, encontrada em Cesareia em 1961. O homem que condenou Jesus, com nome e cargo gravados em pedra.</p>
+      </div>
+      <div class="evidence-item">
+        <span class="mark">—</span>
+        <p>Um pedaço do Evangelho de João copiado por volta de 125 d.C., poucas décadas depois do original. A cópia mais antiga do Novo Testamento que existe. Uma lenda precisa de tempo para crescer. Aqui não houve tempo.</p>
+      </div>
+      <div class="evidence-item">
+        <span class="mark">—</span>
+        <p>Um túmulo vazio que nem os adversários negaram. Eles só tentaram explicar. Para inventar uma explicação, primeiro é preciso admitir o fato.</p>
+      </div>
+    </div>
+    <p>Nenhuma dessas provas foi feita por cristãos para provar a fé. Foram feitas por romanos, por judeus, por burocratas da Babilônia. E todas apontam para a mesma história que os evangelhos contam.</p>
 
     <div class="chapters">
       <p style="font-family:var(--mono);font-size:0.78rem;text-transform:uppercase;letter-spacing:0.08em;color:var(--azure);margin:0 0 12px;">O que você vai encontrar</p>
@@ -115,27 +163,6 @@
         <li><b>O túmulo vazio e o que fazer com tudo isso</b> — o fato que ninguém negou, nem os adversários. E o que fazer depois de ler.</li>
       </ol>
     </div>
-
-    <h2>A prova fala por si</h2>
-    <div class="evidence">
-      <div class="evidence-item">
-        <span class="mark">—</span>
-        <p>Um historiador romano que perseguia cristãos registrou a crucificação de Jesus sob Pôncio Pilatos. O nome dele é Tácito.</p>
-      </div>
-      <div class="evidence-item">
-        <span class="mark">—</span>
-        <p>Uma pedra com o nome de Pilatos, encontrada em Cesareia em 1961. O homem que condenou Jesus, com nome e cargo gravados em pedra.</p>
-      </div>
-      <div class="evidence-item">
-        <span class="mark">—</span>
-        <p>Um pedaço do Evangelho de João copiado por volta de 125 d.C., poucas décadas depois do original. A cópia mais antiga do Novo Testamento que existe.</p>
-      </div>
-      <div class="evidence-item">
-        <span class="mark">—</span>
-        <p>Um túmulo vazio que nem os adversários negaram. Eles só tentaram explicar. Para inventar uma explicação, primeiro é preciso admitir o fato.</p>
-      </div>
-    </div>
-    <p>Nenhuma dessas provas foi feita por cristãos para provar a fé. Foram feitas por romanos, por judeus, por burocratas da Babilônia. E todas apontam para a mesma história que os evangelhos contam.</p>
 
     <div class="guardar">
       <p><b>Capítulo 1</b> "A dúvida não é falta de fé. É o começo da investigação."</p>
@@ -149,7 +176,7 @@
     <div class="who">
       <div class="who-box">
         <h3>É para você se</h3>
-        <p>Você é cristão e quer responder com segurança quando perguntarem.</p>
+        <p>Você já travou numa pergunta sobre a fé e ficou sem resposta.</p>
         <p>Você tem dúvidas e topa olhar para as fontes com honestidade.</p>
         <p>Você quer entender o porquê por trás do que crê.</p>
       </div>
@@ -162,7 +189,8 @@
     </div>
 
     <h2>Quem escreveu</h2>
-    <p>Eu sou o Felipe, missionário e criador do Fala Felipe, onde falo de Bíblia, história e fé todos os dias no Instagram e no Threads. Eu escrevi este livro para ser usado, não para ficar guardado. Marca as páginas. Sublinha as frases. Mostra para o amigo que perguntou. A prova não é para ficar na estante. É para ir para a conversa.</p>
+    <p>Eu sou o Felipe, missionário no sertão nordestino e criador do Fala Felipe.oficial, onde falo de Bíblia, história e fé todos os dias. Não sou um acadêmico distante falando de cima. Sou alguém que já travou igual a você, foi atrás das fontes e voltou com as respostas na mão.</p>
+    <p>Eu escrevi este livro para ser usado, não para ficar guardado. Marca as páginas. Sublinha as frases. Mostra para o amigo que perguntou. A prova não é para ficar na estante. É para ir para a conversa.</p>
 
     <h2>Perguntas frequentes</h2>
     <details class="faq-item" open>
@@ -187,8 +215,8 @@
 
 <section class="cta-final">
   <div class="wrap">
-    <h2>A fé não é cega.</h2>
-    <p>Ela tem fundamento, e fundamento se mostra. Leia e tire suas próprias conclusões.</p>
+    <h2>Chega de travar.</h2>
+    <p>A fé não é cega. Ela tem fundamento, e fundamento se mostra. Leia e tire suas próprias conclusões.</p>
     <div class="price-old">de R$ 47,00</div>
     <div class="price-promo">Em promoção por tempo limitado</div>
     <p style="margin-top:6px;">O valor promocional aparece no checkout.</p>
@@ -198,6 +226,11 @@
 </section>
 
 <footer>© 2026 Fala Felipe</footer>
+
+<div class="barra-fixa">
+  <div class="barra-texto"><b>A História Não Mente</b>Em promoção por tempo limitado</div>
+  <a href="https://pay.kiwify.com.br/Gxm6yUl" target="_blank" rel="noopener">Quero ler agora</a>
+</div>
 
 </body>
 </html>
