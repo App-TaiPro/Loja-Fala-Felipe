@@ -87,6 +87,14 @@ src="https://www.facebook.com/tr?id=4640110326266777&ev=PageView&noscript=1"/></
   .cta-final h2{color:var(--parchment);font-size:1.7rem;margin-bottom:12px;}
   .cta-final p{color:rgba(243,238,227,0.78);max-width:50ch;margin:0 auto 8px;}
   .cta-final .price-old{color:rgba(243,238,227,0.55);}
+  .preco-final{margin:26px auto 6px;max-width:460px;border:1px solid rgba(217,164,65,0.45);border-radius:6px;padding:26px 22px 22px;background:rgba(7,21,39,0.55);}
+  .preco-final .rotulo{font-family:var(--mono);text-transform:uppercase;letter-spacing:0.18em;font-size:0.72rem;color:var(--amber);}
+  .preco-final .de{font-family:var(--mono);font-size:1rem;color:rgba(243,238,227,0.55);text-decoration:line-through;margin-top:12px;}
+  .preco-final .por{font-family:var(--serif-display);font-size:clamp(3rem,12vw,4.4rem);line-height:1;color:var(--amber);margin-top:4px;}
+  .preco-final .por small{font-size:0.38em;vertical-align:top;}
+  .preco-final .economia{display:inline-block;background:var(--amber);color:var(--navy-deep);font-weight:700;font-size:0.85rem;padding:5px 14px;border-radius:999px;margin-top:14px;}
+  .preco-final .comparacao{color:rgba(243,238,227,0.85);font-size:0.98rem;margin:16px auto 0;max-width:38ch;}
+  .preco-final .seguranca{font-family:var(--mono);font-size:0.76rem;color:rgba(243,238,227,0.65);margin-top:16px;line-height:1.7;}
   footer{padding:24px 24px 110px;text-align:center;font-family:var(--mono);font-size:0.72rem;color:#8a8f98;}
   .barra-fixa{position:fixed;left:0;right:0;bottom:0;background:var(--navy-deep);border-top:2px solid var(--amber);padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:flex;align-items:center;justify-content:space-between;gap:14px;z-index:50;}
   .barra-fixa .barra-texto{color:var(--parchment);font-size:0.85rem;line-height:1.3;min-width:0;}
@@ -112,7 +120,7 @@ src="https://www.facebook.com/tr?id=4640110326266777&ev=PageView&noscript=1"/></
       <div class="price-block">
         <div class="price-old">de R$ 47,00</div>
         <div class="price-promo">Em promoção</div>
-        <div class="price-promo-note">O valor promocional aparece no checkout</div>
+        <div class="price-promo-note">Veja o valor especial no final desta página</div>
       </div>
       <a href="https://pay.kiwify.com.br/Gxm6yUl" target="_blank" rel="noopener" class="btn-buy-big" onclick="fbq('track', 'InitiateCheckout', {content_name: 'A História Não Mente', value: 27.90, currency: 'BRL'});">Quero ler agora</a>
       <div class="price-note">PDF liberado imediatamente após a confirmação do pagamento</div>
@@ -234,9 +242,14 @@ src="https://www.facebook.com/tr?id=4640110326266777&ev=PageView&noscript=1"/></
   <div class="wrap">
     <h2>Chega de travar.</h2>
     <p>A fé não é cega. Ela tem fundamento, e fundamento se mostra. Leia e tire suas próprias conclusões.</p>
-    <div class="price-old">de R$ 47,00</div>
-    <div class="price-promo">Em promoção</div>
-    <p style="margin-top:6px;">O valor promocional aparece no checkout.</p>
+    <div class="preco-final">
+      <div class="rotulo">Seu investimento</div>
+      <div class="de">de R$ 47,00</div>
+      <div class="por"><small>por apenas</small> R$ 27,90</div>
+      <div class="economia">Você economiza R$ 19,10</div>
+      <p class="comparacao">Menos do que uma pizza de sexta à noite. A pizza acaba em uma hora. O que você aprende aqui, você carrega para o resto da vida, e da próxima vez que perguntarem, você responde.</p>
+      <div class="seguranca">Pagamento no Pix, cartão ou boleto<br>PDF liberado imediatamente após a confirmação do pagamento<br>Leia no celular, tablet ou computador</div>
+    </div>
     <a href="https://pay.kiwify.com.br/Gxm6yUl" target="_blank" rel="noopener" class="btn-buy-big" onclick="fbq('track', 'InitiateCheckout', {content_name: 'A História Não Mente', value: 27.90, currency: 'BRL'});">Quero ler agora</a>
     <div class="price-note" style="margin-top:14px;">PDF liberado imediatamente após a confirmação do pagamento</div>
   </div>
